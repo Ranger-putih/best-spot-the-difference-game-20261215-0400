@@ -1,5 +1,9 @@
 # Warung Kopi Senja — Cari Bedanya
 
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Ranger-putih/best-spot-the-difference-game-20261215-0400/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Ranger-putih/best-spot-the-difference-game-20261215-0400/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
 Game cari-perbedaan orisinal untuk bounty make.fun
 `best-spot-the-difference-game-20261215-0400`. Dua gambar nyaris identik
 berdampingan; temukan 7 perbedaan di tiap level sebelum waktu habis.
